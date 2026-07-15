@@ -124,7 +124,7 @@ const Login = ({ setToken }) => {
 
                 <div className='login-field login-field-1 mb-6 text-center'>
                     <h1 className='text-2xl font-bold text-black tracking-tight'>Admin Panel</h1>
-                    <p className='text-sm text-gray-500 mt-1'>Sign in to manage your store</p>
+                    <p className='text-sm text-gray-500 mt-1'>Admin login portal to manage store</p>
                 </div>
 
                 <form onSubmit={onSubmitHandler}>
@@ -135,7 +135,7 @@ const Login = ({ setToken }) => {
                             value={email}
                             className='login-input rounded-md w-full px-3 py-2 border border-rose-200 bg-white outline-none text-black placeholder:text-gray-400'
                             type="email"
-                            placeholder='your@email.com'
+                            placeholder='Enter your Email'
                             required
                         />
                     </div>

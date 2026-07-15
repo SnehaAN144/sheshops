@@ -202,7 +202,7 @@ const Footer = () => {
 
               <p>
                 <span className="text-rose-500">✉</span>{' '}
-                support@foreveryou.com
+                support@sheshops.com
               </p>
 
               <p>
@@ -227,7 +227,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
 
           <p className="text-gray-500 text-sm">
-            © 2026 Forever You. All Rights Reserved.
+            © 2026 sheshops. All Rights Reserved.
           </p>
 
           <div className="flex gap-6 mt-4 md:mt-0 text-sm text-gray-500">
